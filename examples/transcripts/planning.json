@@ -1,0 +1,41 @@
+{
+  "meeting_id": "planning-001",
+  "title": "Orchard release planning (fictional)",
+  "participants": [
+    "Mira Chen",
+    "Jon Bell",
+    "Sam Okafor"
+  ],
+  "utterances": [
+    {
+      "id": "u1",
+      "at": "00:00:05",
+      "speaker": "Mira Chen",
+      "text": "Decision: Ship the Orchard export behind a feature flag"
+    },
+    {
+      "id": "u2",
+      "at": "00:00:22",
+      "speaker": "Jon Bell",
+      "text": "Action: Draft the rollback checklist Owner: Jon Bell Due: 2030-04-15."
+    },
+    {
+      "id": "u3",
+      "at": "00:00:41",
+      "speaker": "Sam Okafor",
+      "text": "Risk: Large fictional workspaces may exceed the export time budget"
+    },
+    {
+      "id": "u4",
+      "at": "00:01:02",
+      "speaker": "Mira Chen",
+      "text": "Question: Do we need a separate audit event for cancelled exports?"
+    },
+    {
+      "id": "u5",
+      "at": "00:01:20",
+      "speaker": "Jon Bell",
+      "text": "I can investigate, but that is not a commitment yet."
+    }
+  ]
+}
