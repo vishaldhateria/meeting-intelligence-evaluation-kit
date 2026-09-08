@@ -1,0 +1,57 @@
+{
+  "meeting_id": "planning-001",
+  "insights": [
+    {
+      "id": "g1",
+      "type": "decision",
+      "text": "Ship the Orchard export behind a feature flag",
+      "owner": null,
+      "due_date": null,
+      "evidence": [
+        {
+          "utterance_id": "u1",
+          "quote": "Decision: Ship the Orchard export behind a feature flag"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "action",
+      "text": "Draft the rollback checklist",
+      "owner": "Jon Bell",
+      "due_date": "2030-04-15",
+      "evidence": [
+        {
+          "utterance_id": "u2",
+          "quote": "Action: Draft the rollback checklist Owner: Jon Bell Due: 2030-04-15."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "risk",
+      "text": "Large fictional workspaces may exceed the export time budget",
+      "owner": null,
+      "due_date": null,
+      "evidence": [
+        {
+          "utterance_id": "u3",
+          "quote": "Risk: Large fictional workspaces may exceed the export time budget"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "type": "question",
+      "text": "Do we need a separate audit event for cancelled exports?",
+      "owner": null,
+      "due_date": null,
+      "evidence": [
+        {
+          "utterance_id": "u4",
+          "quote": "Question: Do we need a separate audit event for cancelled exports?"
+        }
+      ]
+    }
+  ]
+}
