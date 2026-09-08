@@ -1,0 +1,26 @@
+[project]
+name = "meeting-intelligence-evaluation-kit"
+version = "0.1.0"
+description = "Deterministic evaluation of evidence-linked meeting insights"
+requires-python = ">=3.11"
+
+[project.scripts]
+meeting-eval = "meeting_eval.cli:entrypoint"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/meeting_eval"]
