@@ -1,0 +1,28 @@
+{
+  "meeting_id": "incident-002",
+  "title": "Fictional Northstar incident review",
+  "participants": [
+    "Ava Reed",
+    "Theo Park"
+  ],
+  "utterances": [
+    {
+      "id": "i1",
+      "at": "00:00:09",
+      "speaker": "Ava Reed",
+      "text": "Decision: Add queue-depth alerts before the next simulation"
+    },
+    {
+      "id": "i2",
+      "at": "00:00:28",
+      "speaker": "Theo Park",
+      "text": "Action: Create a synthetic load fixture Owner: Theo Park Due: 2030-05-02."
+    },
+    {
+      "id": "i3",
+      "at": "00:00:52",
+      "speaker": "Ava Reed",
+      "text": "Risk: Retry storms can hide the original failure signal"
+    }
+  ]
+}
